@@ -88,12 +88,8 @@
       ],
       "drc_exclusions": [
         [
-          "clearance|139806351|104882368|5ec93b15-462d-4648-8baf-88d7db3eb369|e175cc83-858a-4b59-ab15-d066dfeaeeaa",
-          ""
-        ],
-        [
-          "clearance|70337269|127187380|277f2e7b-d7db-4746-b328-797ed90ede45|3016fae7-347f-4f2a-9e32-3cef29597ccc",
-          ""
+          "connection_width|61151199|89401834|87d798d8-dcb4-46cf-a46e-6b60c02feadd|a750cf18-37c2-04c9-030a-45c79bdee41b",
+          "don't care"
         ],
         [
           "courtyards_overlap|78842484|98018851|86a9cdc7-c202-43bb-880d-8996859c1e2d|fa5c6441-53a1-404e-9924-d5428bf605da",
@@ -113,6 +109,18 @@
         ],
         [
           "invalid_outline|25024412|145358295|b6b45131-53a0-4aab-9151-b658448c8667|a2cfc4dd-fbea-4b69-99e7-8d25c6f900d0",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|145625000|81783946|237807ca-5923-428e-9d23-815e0322539b|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|146700000|129977746|820c68b5-ecc5-4704-bbaf-6e621266f43e|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|63100000|132300000|36980d4b-12c9-4863-9aac-221c2391091d|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
@@ -172,11 +180,23 @@
           ""
         ],
         [
+          "shorting_items|139806351|104882368|5ec93b15-462d-4648-8baf-88d7db3eb369|e175cc83-858a-4b59-ab15-d066dfeaeeaa",
+          "don't care"
+        ],
+        [
           "shorting_items|62079138|113135178|005148ea-8b2f-44af-864f-1fc4e68e76dd|13f0b96c-fc39-4baa-bb0c-743912461b04",
           ""
         ],
         [
           "shorting_items|65499502|120577464|35d6316a-80bd-4ef3-b09b-27eea4aef111|9819730c-ef33-4c1c-b935-5bc54635365d",
+          ""
+        ],
+        [
+          "shorting_items|70337269|127187380|277f2e7b-d7db-4746-b328-797ed90ede45|3016fae7-347f-4f2a-9e32-3cef29597ccc",
+          "don't care"
+        ],
+        [
+          "text_thickness|135675000|70600000|ced7883e-022a-4e55-990b-a497d2198bf7|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
@@ -291,7 +311,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -303,7 +322,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -315,7 +333,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -774,8 +791,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": [
       {
         "netclass": "Comm_TP",
