@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 1.27,
-          "width": 1.27
+          "height": 1.39,
+          "width": 1.415
         },
         "silk_line_width": 0.15,
         "silk_text_italic": false,
@@ -88,23 +88,11 @@
       ],
       "drc_exclusions": [
         [
-          "courtyards_overlap|109513617|80186481|43fa9f73-a459-4d4b-a9f5-d99eebc1aa71|86a9cdc7-c202-43bb-880d-8996859c1e2d",
-          ""
+          "connection_width|61151199|89401834|87d798d8-dcb4-46cf-a46e-6b60c02feadd|a750cf18-37c2-04c9-030a-45c79bdee41b",
+          "don't care"
         ],
         [
-          "courtyards_overlap|121190016|97445000|86a9cdc7-c202-43bb-880d-8996859c1e2d|bfe282bc-beb4-4df1-bc18-95d27636236e",
-          ""
-        ],
-        [
-          "courtyards_overlap|78580000|97445000|86a9cdc7-c202-43bb-880d-8996859c1e2d|fa5c6441-53a1-404e-9924-d5428bf605da",
-          ""
-        ],
-        [
-          "courtyards_overlap|90655095|80133448|85e571ed-da4c-47cb-96f3-baa052dfb620|86a9cdc7-c202-43bb-880d-8996859c1e2d",
-          ""
-        ],
-        [
-          "courtyards_overlap|91406279|114936912|0bebd814-dc99-4483-a1ce-bb6dc7ffad94|86a9cdc7-c202-43bb-880d-8996859c1e2d",
+          "courtyards_overlap|78842484|98018851|86a9cdc7-c202-43bb-880d-8996859c1e2d|fa5c6441-53a1-404e-9924-d5428bf605da",
           ""
         ],
         [
@@ -116,11 +104,23 @@
           ""
         ],
         [
-          "malformed_courtyard|114869031|83464844|169a27a4-8260-4fef-8775-2b527e8b530f|00000000-0000-0000-0000-000000000000",
+          "hole_clearance|131470036|80002056|ae3c2ceb-3535-4b1e-8107-9a624c879064|d032c369-b687-4430-96e8-163d8320fa33",
           ""
         ],
         [
-          "malformed_courtyard|118714733|109689453|169a27a4-8260-4fef-8775-2b527e8b530f|00000000-0000-0000-0000-000000000000",
+          "invalid_outline|25024412|145358295|b6b45131-53a0-4aab-9151-b658448c8667|a2cfc4dd-fbea-4b69-99e7-8d25c6f900d0",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|145625000|81783946|237807ca-5923-428e-9d23-815e0322539b|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|146700000|129977746|820c68b5-ecc5-4704-bbaf-6e621266f43e|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|63100000|132300000|36980d4b-12c9-4863-9aac-221c2391091d|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
@@ -128,31 +128,11 @@
           ""
         ],
         [
-          "malformed_courtyard|121190016|103068700|86a9cdc7-c202-43bb-880d-8996859c1e2d|00000000-0000-0000-0000-000000000000",
+          "malformed_courtyard|165076942|137231284|86a9cdc7-c202-43bb-880d-8996859c1e2d|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
-          "malformed_courtyard|164089698|137231284|86a9cdc7-c202-43bb-880d-8996859c1e2d|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "malformed_courtyard|81285050|109689453|169a27a4-8260-4fef-8775-2b527e8b530f|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "malformed_courtyard|81285050|87310547|169a27a4-8260-4fef-8775-2b527e8b530f|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "malformed_courtyard|85128800|113535157|169a27a4-8260-4fef-8775-2b527e8b530f|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "malformed_courtyard|85128800|83464844|169a27a4-8260-4fef-8775-2b527e8b530f|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "malformed_courtyard|89690665|67903935|86a9cdc7-c202-43bb-880d-8996859c1e2d|00000000-0000-0000-0000-000000000000",
+          "malformed_courtyard|169179523|137231284|86a9cdc7-c202-43bb-880d-8996859c1e2d|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
@@ -200,11 +180,27 @@
           ""
         ],
         [
+          "shorting_items|139806351|104882368|5ec93b15-462d-4648-8baf-88d7db3eb369|e175cc83-858a-4b59-ab15-d066dfeaeeaa",
+          "don't care"
+        ],
+        [
           "shorting_items|62079138|113135178|005148ea-8b2f-44af-864f-1fc4e68e76dd|13f0b96c-fc39-4baa-bb0c-743912461b04",
           ""
         ],
         [
           "shorting_items|65499502|120577464|35d6316a-80bd-4ef3-b09b-27eea4aef111|9819730c-ef33-4c1c-b935-5bc54635365d",
+          ""
+        ],
+        [
+          "shorting_items|70337269|127187380|277f2e7b-d7db-4746-b328-797ed90ede45|3016fae7-347f-4f2a-9e32-3cef29597ccc",
+          "don't care"
+        ],
+        [
+          "text_thickness|135675000|70600000|ced7883e-022a-4e55-990b-a497d2198bf7|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "unconnected_items|126288444|64181386|F.Cu|4|54323073-1d51-430b-a90c-f9f9a2ec508d|7bdf4801-4f86-484e-849d-ed8f331e2294",
           ""
         ],
         [
@@ -636,6 +632,7 @@
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -955,6 +952,18 @@
           "label": "LCSC Datasheet",
           "name": "LCSC Datasheet",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Color",
+          "name": "Color",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -1115,7 +1124,7 @@
         "uuid": "770c762f-3a30-4864-b7da-de353459cdd6"
       }
     ],
-    "used_designators": "ART901,R49-50,SW19",
+    "used_designators": "D25,R56",
     "variants": []
   },
   "sheets": [
