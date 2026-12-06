@@ -10,11 +10,11 @@ If you have any questions, feel free to create a Github ticket or email us at ci
 
 ## Render
 
-Coming eventually!
+![Render](Swadge-HW-render.png)
 
 ## Schematic
 
-Coming eventually!
+![Schematic](Swadge-HW.svg)
 
 ## Directories
 
@@ -40,4 +40,4 @@ This directory has the 3D print files for the 2027 Swadge.
 
 ### `Swadge-HW/Manufacturing Information`
 
-This directory has information about manufacturing the Swdage PCB.
+This directory has information about manufacturing the Swadge PCB.
